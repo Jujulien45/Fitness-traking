@@ -2,7 +2,7 @@
 
 This project aims to make an app to track fitness progress. It uses python/flask and a DLL in C for math in the server, it uses a MYSQL database and there are two UI one to visualize data on graphs in JavaScript and the other one is a win-forms app written in C# to modify and create accounts.  
 
-This app works but keep in mind that it's a learning project so I won't come back to improve it and it's pretty bad at doing it's job.    
+This app works but keep in mind that it's a learning project so I won't come back to improve it and it's pretty bad at doing it's job.      
 Sadly the C# interface has mostly been written by IA, I still understand it. "Why is it written by IA", you might ask yourself, it's because our teacher didn't give us a lot of time to make this project and I had to learn a lot of things that we weren't taught during classes. I ran out of time even after working really hard on it. So I chose to use IA which was allowed and advised by our teacher. Still, this project was a lot of fun and I learned so many things !
 
 ## Showcase
